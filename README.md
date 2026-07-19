@@ -9,7 +9,7 @@ A structured, interview-focused knowledge base for front-end development. Each t
 
 | Topic | Interview Prep | Rapid Fire | Status |
 |-------|:--------------:|:----------:|--------|
-| [HTML](./html) | — | — | Scaffolded |
+| [HTML](./html) | [Link](./html/interview-preparation.md) | [Link](./html/rapid-fire.md) | Available |
 | [CSS](./css) | — | — | Scaffolded |
 | [React](./React) | — | — | Coming soon |
 | [Next.js](./nextjs) | — | — | Coming soon |
