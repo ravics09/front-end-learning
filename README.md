@@ -1,0 +1,37 @@
+# Front-End Learning
+
+A structured, interview-focused knowledge base for front-end development. Each topic folder contains two files:
+
+- **`interview-preparation.md`** — Detailed questions and answers from basic to advanced, indexed by difficulty (Basic / Medium / Advanced), written in a natural tone so they're easy to explain in a real interview. Code examples included where helpful.
+- **`rapid-fire.md`** — Compact, one-line facts for quick last-minute revision.
+
+## Topics
+
+| Topic | Interview Prep | Rapid Fire | Status |
+|-------|:--------------:|:----------:|--------|
+| [HTML](./html) | — | — | Scaffolded |
+| [CSS](./css) | — | — | Scaffolded |
+| [React](./React) | — | — | Coming soon |
+| [Next.js](./nextjs) | — | — | Coming soon |
+| [State Management](./state-management) | — | — | Coming soon |
+
+## How to use this repo
+
+1. Start with `interview-preparation.md` for a topic and read the answers in your own words.
+2. The day before an interview, run through `rapid-fire.md` for fast recall.
+3. Focus on the *why* behind each answer — interviewers care about understanding, not memorization.
+
+## Repository structure
+
+```
+front-end-learning/
+├── html/
+├── css/
+├── React/
+├── nextjs/
+└── state-management/
+```
+
+---
+
+Maintained by **Ravi Sharma**.
