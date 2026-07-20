@@ -11,7 +11,7 @@ A structured, interview-focused knowledge base for front-end development. Each t
 |-------|:--------------:|:----------:|--------|
 | [HTML](./html) | [Link](./html/interview-preparation.md) | [Link](./html/rapid-fire.md) | Available |
 | [CSS](./css) | [Link](./css/interview-preparation.md) | [Link](./css/rapid-fire.md) | Available |
-| [React](./React) | [Link](./React/interview-preparation) | — | In progress |
+| [React](./React) | [Link](./React/interview-preparation) | [Link](./React/rapid-fire-round) | Available |
 | [Next.js](./nextjs) | — | — | Coming soon |
 | [State Management](./state-management) | — | — | Coming soon |
 
@@ -21,7 +21,7 @@ The React topic is organized into sub-folders rather than single files:
 
 - **[interview-preparation/](./React/interview-preparation)** — Q&A split by difficulty: [basic](./React/interview-preparation/basic-questions.md), [medium](./React/interview-preparation/medium-questions.md), [advanced](./React/interview-preparation/advanced-questions.md).
 - **[coding-test/](./React/coding-test)** — 24 machine-coding challenges with full solutions (to-do, stopwatch, data fetching, debounced search, pagination, infinite scroll, shopping cart, and more).
-- **rapid-fire-round/** — quick one-line concepts *(coming soon)*.
+- **[rapid-fire-round/](./React/rapid-fire-round)** — quick one-line concepts grouped by topic for last-minute revision.
 
 ## How to use this repo
 
