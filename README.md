@@ -12,7 +12,7 @@ A structured, interview-focused knowledge base for front-end development. Each t
 | [HTML](./html) | [Link](./html/interview-preparation.md) | [Link](./html/rapid-fire.md) | Available |
 | [CSS](./css) | [Link](./css/interview-preparation.md) | [Link](./css/rapid-fire.md) | Available |
 | [React](./React) | [Link](./React/interview-preparation) | [Link](./React/rapid-fire-round) | Available |
-| [Next.js](./nextjs) | [Link](./nextjs/interview-preparation) | [Link](./nextjs/rapid-fire) | In progress |
+| [Next.js](./nextjs) | [Link](./nextjs/interview-preparation) | [Link](./nextjs/rapid-fire) | Available |
 | [State Management](./state-management) | — | — | Coming soon |
 
 ### React section layout
@@ -29,7 +29,7 @@ The Next.js topic (App Router, Next.js 14/15 + React 19, **senior-to-lead** dept
 
 - **[interview-preparation/](./nextjs/interview-preparation)** — senior-to-lead Q&A split by difficulty: [basic](./nextjs/interview-preparation/basic-questions.md), [medium](./nextjs/interview-preparation/medium-questions.md), [advanced](./nextjs/interview-preparation/advanced-questions.md) — covering RSC/hydration, the four caching layers, revalidation, `server-only`/taint security, Server Actions, streaming, parallel/intercepted routes, PPR, Core Web Vitals, deployment, and middleware.
 - **[rapid-fire/](./nextjs/rapid-fire)** — quick one-line concepts for last-minute revision.
-- **[cheatsheet/](./nextjs/cheatsheet)** — condensed reference of file conventions, APIs, and patterns.
+- **[cheatsheet/](./nextjs/cheatsheet)** — condensed reference of file conventions, route config, APIs, directives, and copy-paste patterns.
 - **projects/** — hands-on build exercises *(coming soon)*.
 
 ## How to use this repo
