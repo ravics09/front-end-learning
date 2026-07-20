@@ -27,7 +27,7 @@ The React topic is organized into sub-folders rather than single files:
 
 The Next.js topic (App Router, Next.js 14/15 + React 19, **senior-to-lead** depth) is organized into sub-folders:
 
-- **[interview-preparation/](./nextjs/interview-preparation)** — Q&A split by difficulty: [basic](./nextjs/interview-preparation/basic-questions.md), [medium](./nextjs/interview-preparation/medium-questions.md), [advanced](./nextjs/interview-preparation/advanced-questions.md).
+- **[interview-preparation/](./nextjs/interview-preparation)** — senior-to-lead Q&A split by difficulty: [basic](./nextjs/interview-preparation/basic-questions.md), [medium](./nextjs/interview-preparation/medium-questions.md), [advanced](./nextjs/interview-preparation/advanced-questions.md) — covering RSC/hydration, the four caching layers, revalidation, `server-only`/taint security, Server Actions, streaming, parallel/intercepted routes, PPR, Core Web Vitals, deployment, and middleware.
 - **[rapid-fire/](./nextjs/rapid-fire)** — quick one-line concepts for last-minute revision.
 - **[cheatsheet/](./nextjs/cheatsheet)** — condensed reference of file conventions, APIs, and patterns.
 - **projects/** — hands-on build exercises *(coming soon)*.
