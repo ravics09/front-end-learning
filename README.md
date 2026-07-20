@@ -12,7 +12,7 @@ A structured, interview-focused knowledge base for front-end development. Each t
 | [HTML](./html) | [Link](./html/interview-preparation.md) | [Link](./html/rapid-fire.md) | Available |
 | [CSS](./css) | [Link](./css/interview-preparation.md) | [Link](./css/rapid-fire.md) | Available |
 | [React](./React) | [Link](./React/interview-preparation) | [Link](./React/rapid-fire-round) | Available |
-| [Next.js](./nextjs) | — | — | Coming soon |
+| [Next.js](./nextjs) | [Link](./nextjs/interview-preparation) | [Link](./nextjs/rapid-fire) | In progress |
 | [State Management](./state-management) | — | — | Coming soon |
 
 ### React section layout
@@ -22,6 +22,15 @@ The React topic is organized into sub-folders rather than single files:
 - **[interview-preparation/](./React/interview-preparation)** — Q&A split by difficulty: [basic](./React/interview-preparation/basic-questions.md), [medium](./React/interview-preparation/medium-questions.md), [advanced](./React/interview-preparation/advanced-questions.md).
 - **[coding-test/](./React/coding-test)** — 24 machine-coding challenges, **each in its own folder** with runnable, production-standard solution files. Data fetching uses **TanStack Query** (caching, cancellation, pagination, infinite scroll), search uses a **debounce** hook, global state (cart, toasts) uses **Redux Toolkit**, and forms use **React Hook Form + Zod**. Shared setup lives in [`coding-test/shared/`](./React/coding-test/shared).
 - **[rapid-fire-round/](./React/rapid-fire-round)** — quick one-line concepts grouped by topic for last-minute revision.
+
+### Next.js section layout
+
+The Next.js topic (App Router, Next.js 14/15 + React 19, **senior-to-lead** depth) is organized into sub-folders:
+
+- **[interview-preparation/](./nextjs/interview-preparation)** — Q&A split by difficulty: [basic](./nextjs/interview-preparation/basic-questions.md), [medium](./nextjs/interview-preparation/medium-questions.md), [advanced](./nextjs/interview-preparation/advanced-questions.md).
+- **[rapid-fire/](./nextjs/rapid-fire)** — quick one-line concepts for last-minute revision.
+- **[cheatsheet/](./nextjs/cheatsheet)** — condensed reference of file conventions, APIs, and patterns.
+- **projects/** — hands-on build exercises *(coming soon)*.
 
 ## How to use this repo
 
