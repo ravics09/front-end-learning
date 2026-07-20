@@ -7,7 +7,7 @@ Interview preparation, machine-coding practice, and rapid-fire notes for React.
 | Section | Description | Status |
 |---------|-------------|--------|
 | [Interview Preparation](./interview-preparation) | Q&A split by difficulty: [basic](./interview-preparation/basic-questions.md), [medium](./interview-preparation/medium-questions.md), [advanced](./interview-preparation/advanced-questions.md) | Available |
-| [Coding Test](./coding-test) | Machine-coding challenges with full solutions and explanations | Coming soon |
+| [Coding Test](./coding-test) | 24 machine-coding challenges with full solutions and explanations | Available |
 | [Rapid Fire Round](./rapid-fire-round) | Quick one-line concepts for last-minute revision | Coming soon |
 
 ## How to use
