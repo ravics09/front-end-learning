@@ -20,7 +20,7 @@ A structured, interview-focused knowledge base for front-end development. Each t
 The React topic is organized into sub-folders rather than single files:
 
 - **[interview-preparation/](./React/interview-preparation)** — Q&A split by difficulty: [basic](./React/interview-preparation/basic-questions.md), [medium](./React/interview-preparation/medium-questions.md), [advanced](./React/interview-preparation/advanced-questions.md).
-- **[coding-test/](./React/coding-test)** — 24 machine-coding challenges with full solutions (to-do, stopwatch, data fetching, debounced search, pagination, infinite scroll, shopping cart, and more).
+- **[coding-test/](./React/coding-test)** — 24 machine-coding challenges, **each in its own folder** with runnable, production-standard solution files. Data fetching uses **TanStack Query** (caching, cancellation, pagination, infinite scroll), search uses a **debounce** hook, global state (cart, toasts) uses **Redux Toolkit**, and forms use **React Hook Form + Zod**. Shared setup lives in [`coding-test/shared/`](./React/coding-test/shared).
 - **[rapid-fire-round/](./React/rapid-fire-round)** — quick one-line concepts grouped by topic for last-minute revision.
 
 ## How to use this repo
